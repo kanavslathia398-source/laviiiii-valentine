@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine, Lavi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            max-width: 500px;
+            border: 6px solid #ff4d6d;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #ff4d6d;
+        }
+        .message {
+            color: #d63384;
+            font-size: 1.2rem;
+            margin: 20px 0;
+        }
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        button {
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        #yes {
+            background: #ff4d6d;
+            color: white;
+        }
+        #no {
+            background: #6c757d;
+            color: white;
+            position: relative;
+        }
+        #response {
+            display: none;
+            margin-top: 20px;
+            font-size: 1.5rem;
+            color: #ff4d6d;
+            font-weight: bold;
+        }
+        .footer {
+            margin-top: 20px;
+            color: #ff4d6d;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>💖 Will You Be My Valentine, Lavi? 💖</h1>
+
+    <div class="message">
+        <p>Lavi, you make my days brighter and my smiles wider.</p>
+        <p>Every moment with you feels special.</p>
+        <p>Will you make this Valentine’s Day unforgettable with me?</p>
+    </div>
+
+    <div class="buttons">
+        <button id="yes">YES ❤️</button>
+        <button id="no">No 🙈</button>
+    </div>
+
+    <div id="response">
+        Yayyy! 💕 You just made Kanav the happiest person! 🥰
+    </div>
+
+    <div class="footer">
+        Made with ❤️ by Kanav
+    </div>
+</div>
+
+<script>
+    const noBtn = document.getElementById("no");
+    const yesBtn = document.getElementById("yes");
+    const response = document.getElementById("response");
+
+    noBtn.addEventListener("mouseover", () => {
+        const x = Math.random() * 200 - 100;
+        const y = Math.random() * 200 - 100;
+        noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    });
+
+    yesBtn.addEventListener("click", () => {
+        response.style.display = "block";
+        yesBtn.disabled = true;
+        noBtn.disabled = true;
+    });
+</script>
+
+</body>
+</html>
